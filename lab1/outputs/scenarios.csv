@@ -1,0 +1,4 @@
+Сценарий,Статус,Доход_Z,Проверка_NumPy,Итерации
+Базовый,Optimization terminated successfully. (HiGHS Status 7: Optimal),155.528,True,3
+Дефицитный (-20% B),Optimization terminated successfully. (HiGHS Status 7: Optimal),135.8999,True,4
+Стрессовый,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),,False,0
