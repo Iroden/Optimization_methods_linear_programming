@@ -1,0 +1,5 @@
+Сценарий,Статус,Затраты_тыс_руб,Проверка_NumPy
+Базовый (LP),Optimization terminated successfully. (HiGHS Status 7: Optimal),6583.89,True
+Отказ дуги (Склад-Б->Магазин-4),Optimization terminated successfully. (HiGHS Status 7: Optimal),7126.61,True
+Рост спроса (+20%),The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is Infeasible),,False
+Жадная эвристика,Infeasible (нарушения),6706.68,False
