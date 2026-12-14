@@ -1,0 +1,4 @@
+Сценарий,Статус,Затраты_тыс_руб,Число_скидок_y,Активные_оптовые_пары,Проверка_NumPy
+Базовый,Optimization terminated successfully. (HiGHS Status 7: Optimal),6283.22,5,"П1-Т2, П1-Т3, П3-Т3, П4-Т1, П5-Т4",True
+Дефицитный (-28% мощности),Optimization terminated successfully. (HiGHS Status 7: Optimal),6312.2,5,"П1-Т2, П3-Т3, П4-Т1, П4-Т3, П5-Т4",True
+"Стрессовый (+25% спрос, -35% мощн.)",Optimization terminated successfully. (HiGHS Status 7: Optimal),8100.36,7,"П1-Т2, П2-Т3, П2-Т4, П3-Т3, П4-Т1, П5-Т2, П5-Т4",True
