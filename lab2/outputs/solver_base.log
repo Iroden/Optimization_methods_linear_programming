@@ -1,0 +1,24 @@
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 28 rows; 60 cols; 117 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [2e+00, 1e+01]
+  Bound   [4e+01, 7e+01]
+  RHS     [1e+01, 2e+02]
+Presolving model
+28 rows, 60 cols, 117 nonzeros  0s
+Dependent equations search running on 28 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+28 rows, 60 cols, 117 nonzeros  0s
+Presolve reductions: rows 28(-0); columns 60(-0); nonzeros 117(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 28(1707.5) 0s
+         47     6.5838900000e+03 Pr: 0(0) 0s
+
+Model status        : Optimal
+Simplex   iterations: 47
+Objective value     :  6.5838900000e+03
+P-D objective error :  6.9064461687e-17
+HiGHS run time      :          0.01
